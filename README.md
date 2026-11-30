@@ -23,16 +23,12 @@ Deze uitleg zie je ook in de app, bij de eerste keer openen en via **Hoe werkt h
 
 ## In de app
 
-<p align="center">
-  <img src="screenshots/05-vergrendelscherm.png" width="420" alt="Kaart op het vergrendelscherm">
-</p>
+| Al je kaarten bij elkaar | Kaart toevoegen | Albert Heijn én Lidl |
+|:---:|:---:|:---:|
+| <img src="screenshots/app-kaarten.gif" width="250" alt="Animatie: vegen tussen de AH- en Lidl-kaart in Mijn kaarten"> | <img src="screenshots/app-toevoegen.gif" width="250" alt="Animatie: een screenshot wordt een opgeslagen kaart"> | <img src="screenshots/app-ah-en-lidl.gif" width="250" alt="Animatie: van de Albert Heijn naar de Lidl lopen, de kaart wisselt mee"> |
+| Veeg tussen je kaarten. Per kaart test, vervang of verwijder je hem. | Maak een screenshot van je kaart in de app van de winkel en kies hem. | Loop je van de ene winkel naar de andere, dan wisselt je kaart vanzelf mee. |
 
-| Mijn kaarten | Veeg naar je andere kaart | Tik = groot en fel |
-|---|---|---|
-| <img src="screenshots/01-mijn-kaarten.png" width="230"> | <img src="screenshots/02-carrousel-lidl.png" width="230"> | <img src="screenshots/03-groot-scherm.png" width="230"> |
-
-> De codes in de screenshots zijn bewust zwart gemaakt, en de streepjes in de animaties zijn getekend:
-> geen van beide is een echte, scanbare code.
+> De streepjes en QR-codes in de animaties zijn getekend en kunnen niet gescand worden.
 
 ## Wat het doet
 
