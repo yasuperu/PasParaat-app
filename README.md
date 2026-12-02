@@ -60,8 +60,8 @@ Je kaarten en instellingen blijven bewaard.
 ## Goed om te weten
 
 - Werkt met Albert Heijn Bonuskaart en Lidl Plus. Meer winkels volgen misschien later.
-- Getest op een Google Pixel. Op andere merken (zoals Samsung) kan de kaart op het vergrendelscherm er
-  iets anders uitzien.
+- Getest op Google Pixel en Samsung. Op andere merken kan de kaart op het vergrendelscherm er iets anders
+  uitzien.
 - Het kan een minuut of twee duren voordat je telefoon merkt dat je in de winkel bent.
 - PasParaat is een onafhankelijk project en heeft niets te maken met Albert Heijn of Lidl.
 - Winkellocaties: © [OpenStreetMap](https://www.openstreetmap.org/copyright)-bijdragers (ODbL).
